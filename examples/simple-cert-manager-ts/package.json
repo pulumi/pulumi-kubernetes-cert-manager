@@ -5,7 +5,7 @@
     },
     "dependencies": {
         "@pulumi/kubernetes": "4.35.2",
-        "@pulumi/pulumi": "3.280.0",
+        "@pulumi/pulumi": "3.281.0",
         "@pulumi/kubernetes-cert-manager": "latest",
         "@pulumi/random": "4.21.6",
         "google-protobuf": "3.21.4"
